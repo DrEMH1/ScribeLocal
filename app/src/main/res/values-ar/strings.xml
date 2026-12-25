@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">ScribeLocal</string>
+    <string name="home_search_hint">ابحث في التسجيلات…</string>
+    <string name="home_fab_record">تسجيل</string>
+    <string name="home_settings_cd">الإعدادات</string>
+    <string name="home_empty">لا توجد تسجيلات بعد. اضغط تسجيل للبدء.</string>
+    <string name="home_empty_search">لا توجد نتائج مطابقة.</string>
+    <string name="note_failed_detail">فشلت المعالجة. افتح الملاحظة لإعادة المحاولة.</string>
+
+    <string name="status_recording">جارٍ التسجيل</string>
+    <string name="status_queued">في الانتظار</string>
+    <string name="status_transcribing">جارٍ التفريغ</string>
+    <string name="status_summarizing">جارٍ التلخيص</string>
+    <string name="status_completed">مكتمل</string>
+    <string name="status_failed">فشل</string>
+
+    <string name="recording_title">التسجيل</string>
+    <string name="recording_back_cd">رجوع</string>
+    <string name="recording_state_recording">جارٍ التسجيل…</string>
+    <string name="recording_state_paused">متوقف مؤقتاً</string>
+    <string name="recording_saving">جارٍ الحفظ…</string>
+    <string name="recording_pause">إيقاف مؤقت</string>
+    <string name="recording_resume">استئناف</string>
+    <string name="recording_stop_save">إنهاء وحفظ</string>
+    <string name="recording_hint">يتم حفظ الصوت محلياً بصيغة WAV أحادية 16 كيلوهرتز.</string>
+    <string name="recording_channel_name">تسجيل الصوت</string>
+
+    <string name="error_mic_permission">إذن الميكروفون مطلوب للتسجيل.</string>
+    <string name="error_mic_unavailable">الميكروفون غير متاح حالياً.</string>
+    <string name="error_foreground_start_failed">تعذر بدء خدمة التسجيل.</string>
+    <string name="error_low_storage">لا توجد مساحة تخزين كافية.</string>
+    <string name="error_write_failed">فشل حفظ ملف الصوت.</string>
+    <string name="error_audio_read_failed">فشلت القراءة من الميكروفون.</string>
+
+    <string name="reminder_title">تذكير بمهمة</string>
+    <string name="reminder_channel_name">تذكيرات المهام</string>
+
+    <string name="tab_transcript">النص المفرغ</string>
+    <string name="tab_summary">الملخص</string>
+    <string name="tab_tasks">المهام</string>
+    <string name="action_translate">ترجمة (عربي ⇄ إنجليزي)</string>
+    <string name="action_show_original">عرض الأصل</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_regenerate">إعادة توليد الملخص</string>
+    <string name="action_add_task">إضافة مهمة</string>
+    <string name="task_hint">مهمة جديدة…</string>
+    <string name="empty_transcript">النص المفرغ غير جاهز بعد.</string>
+    <string name="empty_summary">الملخص غير جاهز بعد.</string>
+    <string name="empty_tasks">لا توجد مهام بعد.</string>
+
+    <string name="settings_title">الإعدادات والنماذج</string>
+    <string name="settings_whisper_models">نماذج Whisper (تحويل الصوت لنص)</string>
+    <string name="settings_llm_models">نماذج LLM (التلخيص والمهام)</string>
+    <string name="settings_default_language">لغة التفريغ الافتراضية</string>
+    <string name="settings_translation_packs">حزم الترجمة (ML Kit)</string>
+    <string name="lang_auto">تلقائي</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">الإنجليزية</string>
+    <string name="btn_download">تحميل</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_delete">حذف</string>
+    <string name="btn_use">تفعيل</string>
+    <string name="btn_active">نشط</string>
+    <string name="btn_import_local">استيراد ملف محلي</string>
+</resources>
