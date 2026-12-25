@@ -55,8 +55,7 @@ class LlamaEngine(private val threads: Int = defaultThreadCount()) {
             val nativeHandle = currentHandle()
             require(maxNewTokens in 1..contextTokens) { "maxNewTokens out of range" }
 
-            val cancelHook = currentCoroutineContext()[Job]?.invokeOnCompletion(onCancelling = true) { cause ->
-                if (cause is CancellationException) requestAbort()
+val cancelHook = currentCoroutineContext()[Job]?.invokeOnCompletion { cause ->                if (cause is CancellationException) requestAbort()
             }
             try {
                 LlamaNative.nativeGenerate(nativeHandle, chatMlPrompt(systemPrompt, userPrompt), maxNewTokens)
