@@ -142,7 +142,7 @@ Java_com_scribelocal_engine_LlamaNative_nativeGenerate(JNIEnv* env, jobject, jlo
     llama_kv_cache_clear(handle->ctx);
     for (int32_t pos = 0; pos < n; pos += kPromptBatch) {
         const int32_t chunk = std::min(kPromptBatch, n - pos);
-        if (llama_decode(handle->ctx, llama_batch_get_one(tokens.data() + pos, chunk)) != 0) {
+        if (llama_decode(handle->ctx, llama_batch_get_one(tokens.data() + pos, chunk, pos, 0)) != 0) {
             throw_java(env, "java/lang/RuntimeException", "llama: prompt decode failed");
             return nullptr;
         }
@@ -175,7 +175,7 @@ Java_com_scribelocal_engine_LlamaNative_nativeGenerate(JNIEnv* env, jobject, jlo
         if (len > 0) output.append(piece.data(), static_cast<size_t>(len));
 
         llama_token next = id;
-        if (llama_decode(handle->ctx, llama_batch_get_one(&next, 1)) != 0) {
+        if (llama_decode(handle->ctx, llama_batch_get_one(&next, 1, n + i, 0)) != 0) {
             throw_java(env, "java/lang/RuntimeException", "llama: decode step failed");
             return nullptr;
         }
