@@ -55,8 +55,7 @@ class WhisperEngine(private val threads: Int = defaultThreadCount()) {
             callMutex.withLock {
                 val nativeHandle = currentHandle()
 
-                val cancelHook = currentCoroutineContext()[Job]?.invokeOnCompletion(onCancelling = true) { cause ->
-                    if (cause is CancellationException) requestAbort()
+val cancelHook = currentCoroutineContext()[Job]?.invokeOnCompletion { cause ->                    if (cause is CancellationException) requestAbort()
                 }
                 try {
                     transcribeChunks(nativeHandle, wavFile, language)
